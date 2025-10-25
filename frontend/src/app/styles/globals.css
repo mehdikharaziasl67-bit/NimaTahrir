@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@import 'keen-slider/keen-slider.min.css';
+
+
+/* فونت BYekan */
+@font-face {
+  font-family: 'B1ekan';
+  src: url('/fonts/BYekan.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@theme{
+    --font-byekan: 'BYekan';
+    --font-shabnam_l:'Shabnam_Light';
+    --font-byekan_b:'BYekanBold';
+}
+
+/* Animation for fade in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+.delay-150 {
+  animation-delay: 0.15s;
+  opacity: 0;
+}
+
+.delay-300 {
+  animation-delay: 0.3s;
+  opacity: 0;
+}
+
+/* Float animation for decorative elements */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animation-delay-1000 {
+  animation-delay: 1s;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+/* Custom colors for Technolife */
+:root {
+  --dark-blue: #002B5C;
+  --teal-green: #008080;
+  --yellow: #FFD700;
+}
+
+.bg-dark-blue {
+  background-color: var(--dark-blue);
+}
+
+.text-dark-blue {
+  color: var(--dark-blue);
+}
+
+.bg-teal-green {
+  background-color: var(--teal-green);
+}
+
+.text-teal-green {
+  color: var(--teal-green);
+}
+
+.bg-yellow {
+  background-color: var(--yellow);
+}
+
+.text-yellow {
+  color: var(--yellow);
+}
+
+/* Prevent horizontal scrolling */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* Ensure all elements fit within the viewport */
+* {
+  box-sizing: border-box;
+}
+
+/* Specific fix for containers */
+.container {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Hide scrollbar for product carousels */
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari, Opera*/
+}

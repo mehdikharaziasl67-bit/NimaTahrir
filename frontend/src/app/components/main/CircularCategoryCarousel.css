@@ -1,0 +1,73 @@
+/* CircularCategoryCarousel.css */
+
+.circular-carousel-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.circular-carousel-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.circular-category-item {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.circular-category-link {
+  display: block;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #e5e7eb;
+  transition: all 0.2s ease;
+  width: 96px;
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.circular-category-link:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.circular-category-image {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.circular-category-placeholder {
+  background-color: #f3f4f6;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circular-category-name {
+  margin-top: 8px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #374151;
+  text-align: center;
+  width: 100%;
+  padding: 0 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.circular-category-name:hover {
+  color: #3b82f6;
+}

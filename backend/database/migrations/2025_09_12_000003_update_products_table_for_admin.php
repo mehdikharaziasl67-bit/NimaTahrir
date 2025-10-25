@@ -1,0 +1,43 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::table('products', function (Blueprint $table) {
+            // اضافه کردن فیلدهای جدید اگر وجود ندارند
+            if (!Schema::hasColumn('products', 'status')) {
+                $table->enum('status', ['active', 'inactive'])->default('active')->after('tags');
+            }
+
+            if (!Schema::hasColumn('products', 'stock')) {
+                $table->integer('stock')->default(0)->after('discount_price');
+            }
+
+            if (!Schema::hasColumn('products', 'short_description')) {
+                $table->text('short_description')->nullable()->after('description');
+            }
+
+            if (!Schema::hasColumn('products', 'sku')) {
+                $table->string('sku')->nullable()->unique()->after('slug');
+            }
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::table('products', function (Blueprint $table) {
+            $table->dropColumn(['status', 'stock', 'short_description', 'sku']);
+        });
+    }
+};

@@ -1,0 +1,32 @@
+<!-- Accessible Category Menu (HTML/CSS/JS)
+Switch submenu direction: see .submenu[data-direction] in CSS -->
+<nav class="category-menu" aria-label="Category Menu">
+  <ul class="menu" role="menubar">
+    <li class="menu-item" role="none">
+      <button class="menu-link" aria-haspopup="true" aria-expanded="false" role="menuitem" tabindex="0">Electronics</button>
+      <ul class="submenu" role="menu" aria-label="Electronics Subcategories" data-direction="left">
+        <li role="none"><button class="menu-link" role="menuitem" tabindex="-1">Phones</button></li>
+        <li role="none">
+          <button class="menu-link" aria-haspopup="true" aria-expanded="false" role="menuitem" tabindex="-1">Computers</button>
+          <ul class="submenu" role="menu" aria-label="Computers Subcategories" data-direction="left">
+            <li role="none"><button class="menu-link" role="menuitem" tabindex="-1">Laptops</button></li>
+            <li role="none"><button class="menu-link" role="menuitem" tabindex="-1">Desktops</button></li>
+          </ul>
+        </li>
+        <li role="none"><button class="menu-link" role="menuitem" tabindex="-1">Cameras</button></li>
+      </ul>
+    </li>
+    <li class="menu-item" role="none">
+      <button class="menu-link" aria-haspopup="true" aria-expanded="false" role="menuitem" tabindex="0">Clothing</button>
+      <ul class="submenu" role="menu" aria-label="Clothing Subcategories" data-direction="left">
+        <li role="none"><button class="menu-link" role="menuitem" tabindex="-1">Men</button></li>
+        <li role="none"><button class="menu-link" role="menuitem" tabindex="-1">Women</button></li>
+      </ul>
+    </li>
+    <li class="menu-item" role="none">
+      <button class="menu-link" role="menuitem" tabindex="0">Home</button>
+    </li>
+  </ul>
+</nav>
+
+<!-- Note: To switch submenu direction to right, change data-direction="right" and update CSS variable -->

@@ -1,0 +1,5 @@
+How to switch submenu direction:
+- In HTML, change data-direction="left" to data-direction="right" on .submenu elements.
+- In CSS, .submenu[data-direction="right"] will position submenus to the right.
+- All ARIA, accessibility, and keyboard navigation will work identically.
+- Animation and z-index are handled by CSS variables.
