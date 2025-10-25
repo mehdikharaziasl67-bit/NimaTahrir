@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# Build output
+.next/
+dist/
+out/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.development
+.env.production
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
